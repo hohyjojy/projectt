@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - معلمي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #ffffff; }
+        .input-box { border: 1px solid #e2e8f0; border-radius: 8px; transition: 0.3s; }
+        .input-box:focus-within { border-color: #4D8076; ring: 1px #4D8076; }
+    </style>
+</head>
+<body class="bg-gray-50 md:bg-white">
+
+    <div class="min-h-screen flex flex-col md:flex-row">
+        
+        <div class="hidden md:flex md:w-1/2 items-center justify-center p-12 bg-white">
+            <img src="WhatsApp Image 2026-02-28 at 6.24.35 AM.jpeg" 
+                 alt="Login Illustration" class="max-w-lg">
+        </div>
+
+        <div class="w-full md:w-1/2 flex items-center justify-center p-6 bg-white relative">
+            
+            <div class="absolute top-10 right-0 hidden md:block">
+                <div class="flex items-center">
+                    <div class="w-16 h-[2px] bg-gray-200"></div>
+                    <div class="w-4 h-4 rounded-full border-4 border-[#4D8076] bg-white"></div>
+                </div>
+            </div>
+
+            <div class="w-full max-w-md">
+                <div class="text-center md:text-right mb-8">
+                    <h1 class="text-2xl font-black text-gray-800 mb-6">تسجيل الدخول في منصة معلمي</h1>
+                    
+                    <div class="space-y-3">
+                        <button class="w-full flex items-center justify-center gap-3 py-2 px-4 border border-gray-300 rounded-lg text-sm font-bold hover:bg-gray-50 transition">
+                            <img src="https://img.icons8.com/color/24/google-logo.png" alt="Google">
+                            المتابعة باستخدام جوجل
+                        </button>
+                        <button class="w-full flex items-center justify-center gap-3 py-2 px-4 bg-black text-white rounded-lg text-sm font-bold hover:bg-gray-800 transition">
+                            <img src="https://img.icons8.com/ios-filled/24/ffffff/apple-logo.png" alt="Apple">
+                            المتابعة باستخدام أبل
+                        </button>
+                    </div>
+
+                    <div class="flex items-center my-8">
+                        <div class="flex-grow border-t border-gray-100"></div>
+                        <span class="px-4 text-xs text-gray-400">يرجى إدخال بيانات تسجيل الدخول</span>
+                        <div class="flex-grow border-t border-gray-100"></div>
+                    </div>
+                </div>
+
+                <form class="space-y-4">
+                    <div class="input-box flex items-center p-1">
+                        <input type="email" placeholder="يرجى إدخال البريد الإلكتروني" class="flex-grow p-2 text-right outline-none text-sm">
+                        <div class="p-2 text-gray-400 border-r border-gray-100">
+                            ✉️
+                        </div>
+                    </div>
+
+                    <div class="input-box flex items-center p-1">
+                        <span class="p-2 cursor-pointer text-gray-400">👁️</span>
+                        <input type="password" placeholder="يرجى إدخال كلمة المرور" class="flex-grow p-2 text-right outline-none text-sm">
+                        <div class="p-2 text-gray-400 border-r border-gray-100">
+                            🔒
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center text-xs">
+                        <a href="#" class="text-[#4D8076] hover:underline font-bold">استعادة كلمة المرور؟</a>
+                        <label class="flex items-center gap-2 text-gray-400">
+                            تذكرني <input type="checkbox" class="accent-[#4D8076]">
+                        </label>
+                    </div>
+
+                    <button type="submit" class="w-full bg-[#5D9289] text-white py-3 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-[#4D8076] transition shadow-lg">
+                        <span>تسجيل الدخول</span>
+                        <span class="text-xl">←</span>
+                    </button>
+                </form>
+
+                <div class="flex justify-center gap-4 mt-8">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" class="h-10 cursor-pointer" alt="Google Play">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" class="h-10 cursor-pointer" alt="App Store">
+                </div>
+
+                <div class="mt-10 text-center">
+                    <p class="text-xs text-gray-500 mb-4">لا يوجد لديك حساب، يمكنك التسجيل الآن؟</p>
+                    <div class="flex justify-center gap-4 text-xs font-bold text-[#4D8076]">
+                        <a href="#" class="hover:underline border-b border-[#4D8076]">التسجيل للطلاب والطالبات</a>
+                        <span class="text-gray-200">|</span>
+                        <a href="#" class="hover:underline border-b border-[#4D8076]">التسجيل للمعلمين والمعلمات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

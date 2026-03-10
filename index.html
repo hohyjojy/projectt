@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصتي التعليمية - الواجهة الرئيسية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+        .custom-shape-1 { border-radius: 50px 0 50px 0; }
+        .custom-shape-2 { border-radius: 0 50px 0 50px; }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <nav class="flex items-center justify-between px-8 py-4 shadow-sm bg-white sticky top-0 z-50">
+        <div class="flex items-center gap-4">
+            <div class="font-bold text-2xl text-[#4D8076]">حصتك<span class="text-[#D98E73]">.</span></div>
+            <div class="h-10 w-[1px] bg-gray-200 mx-2"></div>
+            <div class="text-[10px] leading-tight text-gray-500">
+                المنصة معتمدة من:<br>
+                <span class="font-bold text-gray-700 text-[12px]">المركز الوطني للتعليم الإلكتروني</span>
+            </div>
+        </div>
+
+        <div class="hidden md:flex items-center gap-3">
+            <button class="bg-[#D98E73] text-white px-5 py-2 rounded-full flex items-center gap-2 hover:bg-[#c57d63] transition">
+                <span>🎥</span> فيديوهات تعليمية
+            </button>
+            <button class="border border-gray-300 text-gray-600 px-5 py-2 rounded-full flex items-center gap-2 hover:bg-gray-50">
+                <span>🎁</span> بطاقات هدايا
+            </button>
+            <span class="font-bold text-gray-400 px-2 cursor-pointer hover:text-gray-600">ع</span>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <button class="bg-[#4D8076] text-white px-8 py-2 rounded-full font-bold hover:bg-[#3d665e] transition">
+                اشترك معنا
+            </button>
+            <button class="bg-gray-100 text-gray-700 px-6 py-2 rounded-full font-medium hover:bg-gray-200">
+                دخول
+            </button>
+            <div class="relative cursor-pointer">
+                <span class="absolute -top-2 -right-2 bg-black text-white text-[10px] w-5 h-5 flex items-center justify-center rounded-full">0</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container mx-auto px-8 py-16 flex flex-col-reverse md:flex-row items-center gap-12">
+        
+        <div class="w-full md:w-1/2 grid grid-cols-2 gap-3">
+            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=400&q=80" class="custom-shape-1 w-full h-44 object-cover shadow-lg" alt="student">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=400&q=80" class="custom-shape-2 w-full h-44 object-cover shadow-lg" alt="student">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=400&q=80" class="custom-shape-2 w-full h-44 object-cover shadow-lg" alt="student">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=400&q=80" class="custom-shape-1 w-full h-44 object-cover shadow-lg" alt="student">
+        </div>
+
+        <div class="w-full md:w-1/2 text-right">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="flex gap-1">
+                    <div class="w-3 h-3 rotate-45 bg-[#4D8076]"></div>
+                    <div class="w-3 h-3 rotate-45 bg-[#D98E73]"></div>
+                    <div class="w-3 h-3 rotate-45 bg-[#4D8076]"></div>
+                </div>
+                <h2 class="text-xl md:text-2xl font-bold text-gray-800">المنصة الأولى لتوفير معلمين ومعلمات</h2>
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-black text-[#D98E73] mb-8 leading-[1.3]">
+                التدريس الخاص <br> عن بعد
+            </h1>
+            
+            <p class="text-gray-500 text-lg leading-relaxed max-w-xl">
+                تم تصميم منصة حصتك بشكل مبتكر لتوفير خيارات متعددة للحصول على نخبة من المعلمين والمعلمات لتقديم الدروس الخاصة عن بعد لتحقيق التفوق العلمي للطلاب والطالبات.
+            </p>
+        </div>
+    </section>
+
+    <div class="text-center py-10">
+        <h2 class="text-3xl font-bold text-gray-800">اختر الباقة المناسبة</h2>
+    </div>
+
+    <div class="fixed bottom-8 left-8 bg-[#25D366] p-4 rounded-full shadow-2xl cursor-pointer hover:scale-110 transition-transform z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.484 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.309 1.656zm6.29-4.143c1.589.943 3.503 1.441 5.451 1.442 5.566 0 10.091-4.523 10.091-10.088s-4.525-10.089-10.092-10.089c-2.699 0-5.237 1.051-7.144 2.96s-2.959 4.444-2.959 7.143c0 1.9.482 3.75 1.396 5.38l-1.011 3.693 3.769-.989z"/>
+        </svg>
+
+    </div>
+    <section class="bg-[#F9F9F9] py-16 px-8">
+    <div class="container mx-auto">
+        
+        <div class="flex flex-wrap justify-center items-center gap-1 bg-white p-2 rounded-t-2xl shadow-sm border-b border-gray-100">
+            <button class="flex items-center gap-2 px-6 py-3 bg-[#4D8076] text-white rounded-lg font-bold">
+                <span>🏫</span> الابتدائي
+            </button>
+            <button class="flex items-center gap-2 px-6 py-3 text-gray-500 hover:bg-gray-50 rounded-lg transition">
+                <span>🎓</span> المتوسط
+            </button>
+            <button class="flex items-center gap-2 px-6 py-3 text-gray-500 hover:bg-gray-50 rounded-lg transition">
+                <span>👨‍🏫</span> الثانوي
+            </button>
+            <button class="flex items-center gap-2 px-6 py-3 text-gray-500 hover:bg-gray-50 rounded-lg transition">
+                <span>🌐</span> دولي (International)
+            </button>
+            <button class="flex items-center gap-2 px-6 py-3 text-gray-500 hover:bg-gray-50 rounded-lg transition">
+                <span>🏛️</span> الجامعة
+            </button>
+            <button class="flex items-center gap-2 px-6 py-3 text-gray-500 hover:bg-gray-50 rounded-lg transition">
+                <span>📊</span> قياس
+            </button>
+            <button class="flex items-center gap-2 px-6 py-3 text-gray-500 hover:bg-gray-50 rounded-lg transition">
+                <span>💡</span> تطوير مهارات
+            </button>
+            <button class="mr-auto px-6 py-3 bg-[#5D9289] text-white rounded-lg font-bold flex items-center gap-2">
+                 باقة متنوعة ✨
+            </button>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3 bg-white p-6 shadow-sm mb-10 rounded-b-2xl">
+            <button class="border border-gray-200 px-6 py-2 rounded-lg hover:border-[#4D8076] hover:text-[#4D8076] transition">تأسيس الأطفال</button>
+            <button class="border border-gray-200 px-6 py-2 rounded-lg hover:border-[#4D8076] hover:text-[#4D8076] transition">القرآن الكريم</button>
+            <button class="border border-gray-200 px-6 py-2 rounded-lg hover:border-[#4D8076] hover:text-[#4D8076] transition font-bold text-[#4D8076] border-[#4D8076]">الرياضيات</button>
+            <button class="border border-gray-200 px-6 py-2 rounded-lg hover:border-[#4D8076] hover:text-[#4D8076] transition">العلوم</button>
+            <button class="border border-gray-200 px-6 py-2 rounded-lg hover:border-[#4D8076] hover:text-[#4D8076] transition">اللغة العربية</button>
+            <button class="border border-gray-200 px-6 py-2 rounded-lg hover:border-[#4D8076] hover:text-[#4D8076] transition">اللغة الإنجليزية</button>
+            <button class="border border-gray-200 px-6 py-2 rounded-lg hover:border-[#4D8076] hover:text-[#4D8076] transition">الاجتماعيات</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-100">
+                <div class="relative h-48 bg-gray-800">
+                    <img src="https://images.unsplash.com/photo-1509228468518-180dd482180c?auto=format&fit=crop&w=500&q=80" class="w-full h-full object-cover opacity-60" alt="math">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">باقة الرياضيات</h3>
+                    </div>
+                </div>
+                <div class="p-8 text-right">
+                    <div class="flex gap-4 text-xs text-gray-400 mb-4">
+                        <span>💻 كمبيوتر</span>
+                        <span>📱 آيباد</span>
+                        <span>📱 أجهزة ذكية</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4">معلم أو معلمة لمادة الرياضيات لجميع صفوف المرحلة الابتدائية :</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-2">🔹 مدة الحصة 60 دقيقة</li>
+                        <li class="flex items-center gap-2">🔹 متابعة الدروس</li>
+                        <li class="flex items-center gap-2">🔹 مساعدة في حل الواجبات</li>
+                        <li class="flex items-center gap-2">🔹 التدريب على الاختبارات</li>
+                        <li class="flex items-center gap-2">🔹 حصص تفاعلية</li>
+
+                        <div class="mt-6 space-y-3">
+    
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>8 حصص ( سعر الحصة 56 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>2 حصص ( سعر الحصة 64 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm border-2 border-transparent">
+        <span>حصة <span class="text-red-300">مستعجلة</span> اليوم ( سعر الحصة 76 ريال )</span>
+    </button>
+
+</div>
+                    </ul>
+                    <button class="w-full mt-8 py-4 bg-[#F1F5F9] text-[#4D8076] font-bold rounded-2xl hover:bg-[#4D8076] hover:text-white transition-colors">عرض التفاصيل</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-100">
+                <div class="relative h-48 bg-indigo-900">
+                    <img src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=500&q=80" class="w-full h-full object-cover opacity-60" alt="quran">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">باقة القرآن الكريم</h3>
+                    </div>
+                </div>
+                <div class="p-8 text-right">
+                    <div class="flex gap-4 text-xs text-gray-400 mb-4">
+                        <span>💻 كمبيوتر</span>
+                        <span>📱 آيباد</span>
+                        <span>📱 أجهزة ذكية</span>
+
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4">معلم أو معلمة لمادة القرآن الكريم لتصحيح التلاوة ومتابعة الحفظ والتجويد :</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-2">🔹 مدة الحصة 60 دقيقة</li>
+                        <li class="flex items-center gap-2">🔹 متابعة الدروس</li>
+
+                        <li class="flex items-center gap-2">🔹 تعليم النطق الصحيح</li>
+                        <li class="flex items-center gap-2">🔹 معلمين ذوي خبرة</li>
+                        <li class="flex items-center gap-2">🔹 حصص تفاعلية</li>
+
+                        <div class="mt-6 space-y-3">
+    
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>8 حصص ( سعر الحصة 56 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>2 حصص ( سعر الحصة 64 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm border-2 border-transparent">
+        <span>حصة <span class="text-red-300">مستعجلة</span> اليوم ( سعر الحصة 76 ريال )</span>
+    </button>
+
+</div>
+                    </ul>
+                    
+                    <button class="w-full mt-8 py-4 bg-[#F1F5F9] text-[#4D8076] font-bold rounded-2xl hover:bg-[#4D8076] hover:text-white transition-colors">عرض التفاصيل</button>
+                </div>
+            </div>
+
+            <!---->
+        
+            
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-100">
+                <div class="relative h-48 bg-gray-800">
+                    <img src="img/-2147483648_-210039.webp" class="w-full h-full object-cover opacity-60" alt="math">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">باقة العلوم</h3>
+                    </div>
+                </div>
+                <div class="p-8 text-right">
+                    <div class="flex gap-4 text-xs text-gray-400 mb-4">
+                        <span>💻 كمبيوتر</span>
+                        <span>📱 آيباد</span>
+                        <span>📱 أجهزة ذكية</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4">معلم أو معلمة لمادة العلوم لجميع صفوف المرحلة الابتدائية :</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-2">🔹 مدة الحصة 60 دقيقة</li>
+                        <li class="flex items-center gap-2">🔹 متابعة الدروس</li>
+                        <li class="flex items-center gap-2">🔹 مساعدة في حل الواجبات</li>
+                        <li class="flex items-center gap-2"></li>  🔹مساعدة في إعداد البحوث </li>
+
+                        <li class="flex items-center gap-2">🔹 التدريب على الاختبارات</li>
+
+                        <div class="mt-6 space-y-3">
+    
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>8 حصص ( سعر الحصة 56 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>2 حصص ( سعر الحصة 64 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm border-2 border-transparent">
+        <span>حصة <span class="text-red-300">مستعجلة</span> اليوم ( سعر الحصة 76 ريال )</span>
+    </button>
+
+</div>
+                    </ul>
+                    <button class="w-full mt-8 py-4 bg-[#F1F5F9] text-[#4D8076] font-bold rounded-2xl hover:bg-[#4D8076] hover:text-white transition-colors">عرض التفاصيل</button>
+                </div>
+            </div>
+
+            
+<!---->
+
+
+
+
+
+
+
+
+
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-100">
+                <div class="relative h-48 bg-orange-900">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=500&q=80" class="w-full h-full object-cover opacity-60" alt="kids">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">باقة تأسيس الأطفال</h3>
+                    </div>
+                </div>
+                <div class="p-8 text-right">
+                    <div class="flex gap-4 text-xs text-gray-400 mb-4">
+                        <span>💻 كمبيوتر</span>
+                        
+                        <span>📱 آيباد</span>
+                        <span>📱 أجهزة ذكية</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4">معلم أو معلمة لتأسيس الأطفال في كتابة وقراءة الحروف والأرقام :</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-2">🔹 مدة الحصة 60 دقيقة</li>
+                        <li class="flex items-center gap-2">🔹 متابعة الدروس</li>
+
+                        <li class="flex items-center gap-2">🔹 شرح الدروس المستقبلية</li>
+                        <li class="flex items-center gap-2">🔹 تعليم النطق الصحيح</li>
+                        <li class="flex items-center gap-2">🔹 حصص تفاعلية</li>
+
+                        <div class="mt-6 space-y-3">
+    
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>8 حصص ( سعر الحصة 56 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>2 حصص ( سعر الحصة 64 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm border-2 border-transparent">
+        <span>حصة <span class="text-red-300">مستعجلة</span> اليوم ( سعر الحصة 76 ريال )</span>
+    </button>
+
+</div>
+                    </ul>
+                    <button class="w-full mt-8 py-4 bg-[#F1F5F9] text-[#4D8076] font-bold rounded-2xl hover:bg-[#4D8076] hover:text-white transition-colors">عرض التفاصيل</button>
+                </div>
+            </div>
+            <!---->
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-100">
+                <div class="relative h-48 bg-orange-900">
+                    <img src="img/photo_٢٠٢٦-٠٣-١١_٠٠-٣٤-٥٧.jpg" class="w-full h-full object-cover opacity-60" alt="kids">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">باقة اللغة العربية</h3>
+                    </div>
+                </div>
+                <div class="p-8 text-right">
+                    <div class="flex gap-4 text-xs text-gray-400 mb-4">
+                        <span>💻 كمبيوتر</span>
+
+                        <span>📱 آيباد</span>
+                        <span>📱 أجهزة ذكية</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4">معلم أو معلمة لمادة اللغة العربية  لجميع صفوف المرحلة الابتدائية:</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-2">🔹 مدة الحصة 60 دقيقة</li>
+                        <li class="flex items-center gap-2">🔹 متابعة الدروس </li>
+                        <li class="flex items-center gap-2">🔹 مساعدة في حل الواجبات</li>
+                        <li class="flex items-center gap-2">🔹 مساعدة في إعدادالبحوث</li>
+                        <li class="flex items-center gap-2">🔹 تدريب على الاختبارات</li>
+
+                        <div class="mt-6 space-y-3">
+    
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>8 حصص ( سعر الحصة 56 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>2 حصص ( سعر الحصة 64 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm border-2 border-transparent">
+        <span>حصة <span class="text-red-300">مستعجلة</span> اليوم ( سعر الحصة 76 ريال )</span>
+    </button>
+
+</div>
+                    </ul>
+                    <button class="w-full mt-8 py-4 bg-[#F1F5F9] text-[#4D8076] font-bold rounded-2xl hover:bg-[#4D8076] hover:text-white transition-colors">عرض التفاصيل</button>
+                </div>
+            </div>
+            <!---->
+
+            <!---->
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-100">
+                <div class="relative h-48 bg-orange-900">
+                    <img src="img/photo_٢٠٢٦-٠٣-١١_٠٠-٣٥-٠٩.jpg" class="w-full h-full object-cover opacity-60" alt="kids">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">باقة اللغة الإنجليزية</h3>
+                    </div>
+                </div>
+                <div class="p-8 text-right">
+                    <div class="flex gap-4 text-xs text-gray-400 mb-4">
+                        <span>💻 كمبيوتر</span>
+
+                        <span>📱 آيباد</span>
+                        <span>📱 أجهزة ذكية</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4">معلم أو معلمة لمادة اللغة الإنجليزية  لجميع صفوف المرحلة الابتدائية:</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-2">🔹 مدة الحصة 60 دقيقة</li>
+                        <li class="flex items-center gap-2">🔹 متابعة الدروس </li>
+                        <li class="flex items-center gap-2">🔹 مساعدة في حل الواجبات</li>
+                        <li class="flex items-center gap-2">🔹 التدريب على الأختبارات</li>
+                        <li class="flex items-center gap-2">🔹 حصص تفاعلية</li>
+
+                        <div class="mt-6 space-y-3">
+    
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>8 حصص ( سعر الحصة 56 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>2 حصص ( سعر الحصة 64 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm border-2 border-transparent">
+        <span>حصة <span class="text-red-300">مستعجلة</span> اليوم ( سعر الحصة 76 ريال )</span>
+    </button>
+
+</div>
+                    </ul>
+                    <button class="w-full mt-8 py-4 bg-[#F1F5F9] text-[#4D8076] font-bold rounded-2xl hover:bg-[#4D8076] hover:text-white transition-colors">عرض التفاصيل</button>
+                </div>
+            </div>
+            <!---->
+
+            <!---->
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-100">
+                <div class="relative h-48 bg-orange-900">
+                    <img src="img/photo_2026-03-11_00-35-44.jpg" class="w-full h-full object-cover opacity-60" alt="kids">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">باقة الاجتماعيات</h3>
+                    </div>
+                </div>
+                <div class="p-8 text-right">
+                    <div class="flex gap-4 text-xs text-gray-400 mb-4">
+                        <span>💻 كمبيوتر</span>
+
+                        <span>📱 آيباد</span>
+                        <span>📱 أجهزة ذكية</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4">معلم أو معلمة لمادة الاجتماعيات  لجميع صفوف المرحلة الابتدائية:</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-2">🔹 مدة الحصة 60 دقيقة</li>
+                        <li class="flex items-center gap-2">🔹 متابعة الدروس </li>
+                        <li class="flex items-center gap-2">🔹 مساعدة في حل الواجبات</li>
+                        <li class="flex items-center gap-2">🔹 التدريب على الاختبارات</li>
+                        <li class="flex items-center gap-2">🔹 حصص تفاعلية</li>
+
+                        <div class="mt-6 space-y-3">
+    
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>8 حصص ( سعر الحصة 56 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm">
+        <span>2 حصص ( سعر الحصة 64 ريال )</span>
+    </button>
+
+    <button class="w-full bg-[#5D9289] text-white py-3 rounded-xl font-bold flex justify-center items-center gap-2 hover:bg-[#4d7a72] transition shadow-sm border-2 border-transparent">
+        <span>حصة <span class="text-red-300">مستعجلة</span> اليوم ( سعر الحصة 76 ريال )</span>
+    </button>
+
+</div>
+                    </ul>
+                    <button class="w-full mt-8 py-4 bg-[#F1F5F9] text-[#4D8076] font-bold rounded-2xl hover:bg-[#4D8076] hover:text-white transition-colors">عرض التفاصيل</button>
+                </div>
+            </div>
+
+            <!---->
+
+</section>
+<section class="py-20 bg-[#F8F9FA] px-6">
+    <div class="container mx-auto">
+        <h2 class="text-4xl font-black text-center mb-12 text-gray-800">لماذا منصة <span class="text-[#4D8076]">حصتك</span> الأفضل</h2>
+
+        <div class="bg-white rounded-[2.5rem] shadow-2xl shadow-gray-200/50 p-10 md:p-16">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8 text-center">
+                
+                <div class="flex flex-col items-center group">
+                    <div class="mb-6 text-[#5D9289] text-4xl group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black mb-4 text-gray-800">السعر</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">باقات بأسعار مناسبة للجميع</p>
+                </div>
+
+                <div class="flex flex-col items-center group">
+                    <div class="mb-6 text-[#5D9289] text-4xl group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black mb-4 text-gray-800">إشراف</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">فريق إشرافي وأكاديمي لتقييم مستوى تقديم الخدمات ومعالجة ملاحظات الطلاب والطالبات</p>
+                </div>
+
+                <div class="flex flex-col items-center group">
+                    <div class="mb-6 text-[#5D9289] text-4xl group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black mb-4 text-gray-800">الوقت</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">مرونة في اختيار وقت الحصص وتغيير المعلم الخاص وبشكل فوري</p>
+                </div>
+
+                <div class="flex flex-col items-center group">
+                    <div class="mb-6 text-[#5D9289] text-4xl group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black mb-4 text-gray-800">التدريس</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">شرح الدروس والتسميع والمساعدة في حل الواجبات وإعداد البحوث والمطويات والتدريب على الاختبارات</p>
+                </div>
+
+                <div class="flex flex-col items-center group">
+                    <div class="mb-6 text-[#5D9289] text-4xl group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black mb-4 text-gray-800">الجودة</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">معلمين ومعلمات حاصلين على الشهادات العلمية التي تمكنهم من تقديم الدروس الخصوصية</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-20 bg-[#F8F9FA] px-6">
+    <div class="container mx-auto">
+        <h2 class="text-4xl font-black text-center mb-16 text-gray-800">تقييم العملاء</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="bg-white p-8 rounded-[2rem] shadow-xl shadow-gray-200/40 relative flex flex-col justify-between">
+                <div>
+                    <div class="text-5xl text-gray-200 font-serif absolute top-6 left-8 rotate-180">"</div>
+                    <p class="text-gray-600 leading-relaxed text-lg mb-8 relative z-10">
+                        ومع نهاية الترم الثاني شكراً لكم فعلاً ارتحت كثير وبنتي تفوقت كثير بالدرجات وزاد حماسها للمذاكرة والمعلمات مره متعاونات وما ينهون الحصة إلا ومتأكدين من فهمها للدرس ويعطون فوق الوقت لاحظت انهم جداً جداً مهتمين بالتعليم.
+                    </p>
+                </div>
+                <div class="flex items-center gap-4 mt-4 border-t pt-6">
+                    <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center overflow-hidden">
+                        <svg class="w-8 h-8 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <span class="font-bold text-gray-700">والدة طفلين</span>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] shadow-xl shadow-gray-200/40 relative flex flex-col justify-between">
+                <div>
+                    <div class="text-5xl text-gray-200 font-serif absolute top-6 left-8 rotate-180">"</div>
+                    <p class="text-gray-600 leading-relaxed text-lg mb-8 relative z-10">
+                        تجربتي مع منصة معلمي رائعة جداً بدأت قبل الاختبارات النصف الأول بأسبوع، أخذت 4 حصص مكثفة وقدرت أجيب درجة عالية النصف الثاني أشتركت من البداية والحمد لله درجاتي كاملة والمعلمة مرة شاطرة وتوصل المعلومة بطريقة مبسطة مرة.
+                    </p>
+                </div>
+                <div class="flex items-center gap-4 mt-4 border-t pt-6">
+                    <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center overflow-hidden">
+                        <svg class="w-8 h-8 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <span class="font-bold text-gray-700">طالبة أول ثانوي</span>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] shadow-xl shadow-gray-200/40 relative flex flex-col justify-between">
+                <div>
+                    <div class="text-5xl text-gray-200 font-serif absolute top-6 left-8 rotate-180">"</div>
+                    <p class="text-gray-600 leading-relaxed text-lg mb-8 relative z-10">
+                        ماشاء الله منصة معلمي أكثر من رائعة 😍 المعلمات جداً رائعات في شرحهم 👌 ماقد طلعت من الحصة إلا وأنا فاهمه 👩‍🏫 الدرس ماشاء الله .
+                    </p>
+                </div>
+                <div class="flex items-center gap-4 mt-4 border-t pt-6">
+                    <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center overflow-hidden">
+                        <svg class="w-8 h-8 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <span class="font-bold text-gray-700">لمى</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="py-20 bg-[#F8F9FA] px-6 relative overflow-hidden">
+    <div class="absolute top-10 right-1/4 opacity-20 rotate-12 text-4xl">✏️</div>
+    <div class="absolute bottom-10 left-10 opacity-20 -rotate-12 text-4xl">📓</div>
+
+    <div class="container mx-auto">
+        <h2 class="text-4xl font-black text-center mb-16 text-gray-800 flex justify-center items-center gap-4">
+            خطوات التسجيل في الموقع <span class="text-3xl">✏️</span>
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="bg-white rounded-[2rem] shadow-xl shadow-gray-200/50 overflow-hidden group hover:-translate-y-2 transition-transform duration-300">
+                <div class="h-56 bg-[#FDF2F0] flex items-center justify-center p-6">
+                    <div class="relative w-full h-full bg-[#F5E6E3] rounded-xl flex items-center justify-center border-b-4 border-gray-200">
+                        <div class="w-1/2 h-2/3 bg-white rounded-md shadow-sm p-2">
+                             <div class="w-full h-2 bg-gray-100 mb-2"></div>
+                             <div class="w-2/3 h-2 bg-gray-100"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-xl font-black text-gray-700">التسجيل في الموقع</h3>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[2rem] shadow-xl shadow-gray-200/50 overflow-hidden group hover:-translate-y-2 transition-transform duration-300">
+                <div class="h-56 bg-[#E6EFED] flex items-center justify-center p-6">
+                    <div class="w-full h-full bg-[#D8E4E1] rounded-xl flex flex-col gap-2 p-6">
+                        <div class="w-full h-4 bg-white/50 rounded shadow-inner"></div>
+                        <div class="w-full h-4 bg-white rounded shadow-sm flex items-center px-2">
+                            <div class="w-2 h-2 bg-[#4D8076] rounded-full"></div>
+                        </div>
+                        <div class="w-full h-4 bg-white/50 rounded shadow-inner"></div>
+                    </div>
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-xl font-black text-gray-700">اختيار الباقة والمعلم</h3>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[2rem] shadow-xl shadow-gray-200/50 overflow-hidden group hover:-translate-y-2 transition-transform duration-300">
+                <div class="h-56 bg-[#EAE0E0] flex items-center justify-center p-6">
+                    <div class="relative w-40 h-24 bg-[#D1C2C2] rounded-lg border-2 border-white flex items-center justify-end p-2">
+                         <div class="w-8 h-8 bg-gray-700 rounded-sm"></div>
+                    </div>
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-xl font-black text-gray-700">السداد وبدء الدروس</h3>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="py-16 bg-white px-6">
+    <div class="container mx-auto flex flex-col lg:flex-row gap-8">
+        
+        <div class="w-full lg:w-2/3 grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <div class="bg-white p-8 rounded-[2rem] shadow-lg shadow-gray-100 border border-gray-50 text-center flex flex-col items-center">
+                <div class="w-16 h-16 bg-[#8B2323] rounded-full flex items-center justify-center mb-6">
+                    <img src="https://img.icons8.com/ios-filled/50/ffffff/light-on.png" class="w-8 h-8" alt="experience">
+                </div>
+                <h3 class="text-xl font-black mb-4">التجربة</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">يقدم تجربة تعليمية فريدة وفردية</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] shadow-lg shadow-gray-100 border border-gray-50 text-center flex flex-col items-center">
+                <div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mb-6">
+                    <img src="https://img.icons8.com/ios-filled/50/ffffff/user-credentials.png" class="w-8 h-8" alt="habits">
+                </div>
+                <h3 class="text-xl font-black mb-4">العادات</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">يزيد من عادات الدراسة الجيدة</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] shadow-lg shadow-gray-100 border border-gray-50 text-center flex flex-col items-center">
+                <div class="w-16 h-16 bg-gray-400 rounded-full flex items-center justify-center mb-6">
+                    <img src="https://img.icons8.com/ios-filled/50/ffffff/conference-call.png" class="w-8 h-8" alt="performance">
+                </div>
+                <h3 class="text-xl font-black mb-4">الأداء</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">يحسن الأداء الأكاديمي والنمو الشخصي</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] shadow-lg shadow-gray-100 border border-gray-50 text-center flex flex-col items-center">
+                <div class="w-16 h-16 bg-[#D98E73] rounded-full flex items-center justify-center mb-6">
+                    <img src="https://img.icons8.com/ios-filled/50/ffffff/gender-neutral-user.png" class="w-8 h-8" alt="thinking">
+                </div>
+                <h3 class="text-xl font-black mb-4">التفكير</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">يشجع على مستوى أعلى من التفكير</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] shadow-lg shadow-gray-100 border border-gray-50 text-center flex flex-col items-center">
+                <div class="w-16 h-16 bg-[#5D9289] rounded-full flex items-center justify-center mb-6">
+                    <img src="https://img.icons8.com/ios-filled/50/ffffff/graduation-cap.png" class="w-8 h-8" alt="learning">
+                </div>
+                <h3 class="text-xl font-black mb-4">التعلم</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">يساعد على أن تصبح متعلماً مستقلاً</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] shadow-lg shadow-gray-100 border border-gray-50 text-center flex flex-col items-center">
+                <div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mb-6">
+                    <img src="https://img.icons8.com/ios-filled/50/ffffff/classroom.png" class="w-8 h-8" alt="school">
+                </div>
+                <h3 class="text-xl font-black mb-4">المدرسة</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">يدعم التعلم داخل الفصل</p>
+            </div>
+
+        </div>
+
+        <div class="w-full lg:w-1/3 bg-[#5D9289] rounded-[2.5rem] p-12 text-white flex flex-col justify-center relative overflow-hidden">
+            <div class="absolute top-4 right-4 opacity-20 w-24 h-24 border-2 border-white rounded-lg rotate-12"></div>
+            <div class="absolute bottom-4 left-4 opacity-20 w-16 h-16 border-2 border-white rounded-full"></div>
+            
+            <h2 class="text-6xl font-black leading-tight mb-4 relative z-10">الاستثمار في تعليم الأبناء</h2>
+            <div class="w-20 h-2 bg-white/30 rounded-full mb-8"></div>
+            <p class="text-white/80 text-xl font-medium leading-relaxed italic">
+                "أفضل استثمار هو ما تضعه في عقول أبنائك اليوم ليحصدوا ثماره غداً"
+            </p>
+        </div>
+
+    </div>
+</section>
+<footer class="bg-black text-white pt-16 pb-8 px-6 mt-20">
+    <div class="container mx-auto">
+        
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-right mb-12">
+            
+            <div class="md:col-span-1">
+                <div class="flex items-center justify-end mb-6">
+                    <span class="text-3xl font-black text-[#5D9289]">حصتك<span class="text-[#D98E73]">.</span></span>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    المنصة العربية الأولى التي توفر أفضل المعلمين والمعلمات لتقديم الدروس الخاصة للطلاب والطالبات في منطقة الخليج العربي بأسعار منافسة، ومرونة عالية تتيح إمكانية تغيير المعلمين واختيار الأوقات المناسبة للحصول على الدروس الخاصة بما يحقق التفوق العلمي للطلاب والطالبات في مسيرتهم التعليمية.
+                </p>
+                
+                <div class="mt-8 flex flex-col gap-3 items-end">
+                    <h4 class="font-bold mb-2">تواصل معنا</h4>
+                    <div class="flex gap-4 mb-4">
+                        <a href="#" class="w-8 h-8 flex items-center justify-center bg-[#1DA1F2] rounded-full hover:scale-110 transition"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png" class="w-4 h-4"/></a>
+                        <a href="#" class="w-8 h-8 flex items-center justify-center bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-500 rounded-full hover:scale-110 transition"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png" class="w-4 h-4"/></a>
+                        <a href="#" class="w-8 h-8 flex items-center justify-center bg-black border border-white rounded-full hover:scale-110 transition"><img src="https://img.icons8.com/ios-filled/24/ffffff/tiktok.png" class="w-4 h-4"/></a>
+                    </div>
+                    <div class="flex gap-3">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" class="h-10 cursor-pointer" alt="App Store">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" class="h-10 cursor-pointer" alt="Google Play">
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-xl font-black mb-8 border-b border-gray-800 pb-2 inline-block">عن حصتك </h3>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">الصفحة الرئيسية</a></li>
+                    <li><a href="#" class="hover:text-white transition">التسجيل للطلاب والطالبات</a></li>
+                    <li><a href="#" class="hover:text-white transition">التسجيل للمعلمين والمعلمات</a></li>
+                    <li><a href="#" class="hover:text-white transition">التسجيل كمسوق</a></li>
+                    <li><a href="#" class="hover:text-white transition">الاشتراكات</a></li>
+                    <li><a href="#" class="hover:text-white transition">دليل تعريف المقررات</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-xl font-black mb-8 border-b border-gray-800 pb-2 inline-block">المزيد</h3>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">حول المنصة</a></li>
+                    <li><a href="#" class="hover:text-white transition">تواصل معنا</a></li>
+                    <li><a href="#" class="hover:text-white transition">الأسئلة الشائعة</a></li>
+                    <li><a href="#" class="hover:text-white transition">كيف تعمل المنصة</a></li>
+                    <li><a href="#" class="hover:text-white transition">شروط وأحكام</a></li>
+                    <li><a href="#" class="hover:text-white transition">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+
+            <div class="flex justify-center md:justify-end items-start">
+                 <img src="/path-to-official-logo.png" class="h-20 opacity-80" alt="hstk Logo">
+            </div>
+
+        </div>
+
+        <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            
+            <div class="flex flex-wrap gap-4 items-center justify-center grayscale opacity-80 hover:grayscale-0 transition-all">
+                <div class="bg-white px-3 py-1 rounded text-black text-[10px] font-bold">tabby</div>
+                <div class="bg-white px-3 py-1 rounded text-black text-[10px] font-bold">tamara</div>
+                <img src="https://img.icons8.com/color/48/000000/visa.png" class="h-6"/>
+                <img src="https://img.icons8.com/color/48/000000/mastercard.png" class="h-6"/>
+                <img src="https://img.icons8.com/color/48/000000/apple-pay.png" class="h-6"/>
+                <div class="bg-[#007AB7] px-2 py-1 rounded text-white text-[10px]">مدى mada</div>
+            </div>
+
+            <p class="text-gray-500 text-sm">
+                Copyright © 2026 <span class="text-white">moalimy.com</span> All Rights Reserved
+            </p>
+        </div>
+    </div>
+</footer>
+
+
+</body>
+</html>

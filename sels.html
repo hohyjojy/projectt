@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التسجيل كمسوق | منصة معلمي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+        .input-shadow { box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+        .gradient-btn { background: linear-gradient(90deg, #4D8076 0%, #5D9289 100%); }
+    </style>
+</head>
+<body class="bg-[#F9FAFB]">
+
+    <nav class="bg-white py-4 px-6 md:px-20 flex justify-between items-center border-b border-gray-100">
+        <div class="flex items-center gap-4">
+            <div class="relative">
+                <span class="absolute -top-1 -right-1 bg-black text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                <img src="https://img.icons8.com/material-outlined/24/4D8076/shopping-cart--v1.png" alt="cart"/>
+            </div>
+            <a href="#" class="bg-gray-100 text-gray-600 px-6 py-2 rounded-full font-bold text-sm">دخول</a>
+            <a href="#" class="bg-[#4D8076] text-white px-6 py-2 rounded-full font-bold text-sm">اشترك معنا</a>
+        </div>
+        <img src="https://moalimy.com/assets/images/logo.png" class="h-10 md:h-12" alt="Moalimy Logo">
+    </nav>
+
+    <main class="container mx-auto py-10 px-4 flex flex-col md:flex-row gap-10 items-start">
+        
+        <div class="w-full md:w-1/2 bg-white rounded-[2rem] p-8 md:p-12 shadow-sm border border-gray-50">
+            <div class="text-center mb-8">
+                <h1 class="text-2xl font-black text-gray-800">التسجيل كمسوق</h1>
+                <p class="text-gray-400 text-sm mt-2 italic">نأمل تعبئة الحقول وإكمال عملية التسجيل</p>
+            </div>
+
+            <form class="space-y-4">
+                <div class="relative border-b border-gray-100">
+                    <input type="text" placeholder="يرجى إدخال الإسم" class="w-full p-4 pr-12 outline-none text-sm text-right">
+                    <span class="absolute right-4 top-4 opacity-30 text-lg">👤</span>
+                </div>
+
+                <div class="relative border-b border-gray-100">
+                    <input type="email" placeholder="يرجى إدخال البريد الإلكتروني" class="w-full p-4 pr-12 outline-none text-sm text-right">
+                    <span class="absolute right-4 top-4 opacity-30 text-lg">✉️</span>
+                </div>
+
+                <div class="relative border-b border-gray-100">
+                    <input type="email" placeholder="إعادة إدخال البريد الإلكتروني" class="w-full p-4 pr-12 outline-none text-sm text-right">
+                    <span class="absolute right-4 top-4 opacity-30 text-lg">✉️</span>
+                </div>
+
+                <div class="flex gap-2 border-b border-gray-100 p-1">
+                    <div class="flex items-center gap-2 px-3 bg-gray-50 rounded-lg">
+                        <img src="https://img.icons8.com/color/20/saudi-arabia.png" alt="sa">
+                        <span class="text-xs font-bold">+966</span>
+                        <span class="text-gray-300">▼</span>
+                    </div>
+                    <input type="tel" placeholder="يرجى إدخال رقم الجوال" class="flex-1 p-3 outline-none text-sm text-right bg-transparent">
+                    <span class="p-3 opacity-30">📞</span>
+                </div>
+
+                <div class="relative">
+                    <textarea placeholder="يرجى إدخال الخبرات والمهارات التسويقية" class="w-full p-4 bg-gray-50 border border-gray-100 rounded-xl h-28 outline-none text-sm text-right focus:border-[#4D8076] transition"></textarea>
+                </div>
+
+                <div class="relative border-b border-gray-100">
+                    <input type="password" placeholder="يرجى إدخال كلمة المرور" class="w-full p-4 pr-12 outline-none text-sm text-right">
+                    <span class="absolute right-4 top-4 opacity-30 text-lg">🔒</span>
+                    <span class="absolute left-4 top-4 opacity-30 cursor-pointer">👁️</span>
+                </div>
+
+                <div class="flex items-start gap-2 p-2">
+                    <input type="checkbox" class="mt-1 accent-[#4D8076]">
+                    <p class="text-[10px] text-gray-400 leading-relaxed text-right">
+                        بالضغط على "تسجيل"، فإنك توافق على شروط استخدام منصة معلمي بما فيها الرموز الترويجية، وتقر بأنك قرأت سياسة الخصوصية.
+                    </p>
+                </div>
+
+                <button class="w-full gradient-btn text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:opacity-90 transition shadow-lg">
+                    <span class="text-xl">←</span>
+                    <span>تسجيل</span>
+                </button>
+            </form>
+
+            <div class="mt-8 text-center space-y-3">
+                <p class="text-xs text-gray-500 font-bold underline cursor-pointer">إذا كنت مسجلاً مسبقاً، يمكنك الدخول مباشرة</p>
+                <div class="flex justify-center gap-4 text-[10px] font-black text-[#4D8076]">
+                    <a href="#" class="hover:underline">التسجيل كمعلم أو معلمة</a>
+                    <span class="text-gray-200">|</span>
+                    <a href="#" class="hover:underline">التسجيل كطالب أو طالبة</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-full md:w-1/2 flex flex-col items-center justify-center pt-10">
+            <img src="https://img.freepik.com/free-vector/blogging-concept-illustration_114360-788.jpg" alt="Marketing Illustration" class="max-w-md drop-shadow-xl">
+            <div class="text-center mt-6">
+                <h2 class="text-[#4D8076] text-xl font-black italic">أهلاً بك في فريق معلمي التسويقي</h2>
+                <p class="text-gray-400 text-sm mt-2">ابدأ بربح عمولات مجزية من خلال نشر العلم</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-100 pt-16 pb-8 px-6 md:px-20 mt-20">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-right">
+            
+            <div class="order-last md:order-first">
+                <h3 class="font-black text-gray-800 mb-6">بيانات التواصل</h3>
+                <p class="text-gray-400 text-xs mb-6 leading-relaxed">
+                    يمكنك متابعة أخبار منصة معلمي من خلال حسابات التواصل الاجتماعي للمنصة والتواصل من خلال البريد الإلكتروني:
+                </p>
+                <div class="space-y-3 mb-6">
+                    <div class="flex items-center justify-end gap-2 text-[#4D8076] font-bold text-sm">
+                        <span>+966503565836</span>
+                        <img src="https://img.icons8.com/color/24/whatsapp.png" class="w-5 h-5"/>
+                    </div>
+                    <div class="flex items-center justify-end gap-2 text-gray-600 text-sm font-bold">
+                        <span>info@moalimy.com</span>
+                        <img src="https://img.icons8.com/color/24/gmail-new.png" class="w-5 h-5"/>
+                    </div>
+                </div>
+                <div class="flex justify-end gap-3 mb-8">
+                    <img src="https://img.icons8.com/ios-filled/24/4D8076/twitter.png" class="w-5 h-5 opacity-50"/>
+                    <img src="https://img.icons8.com/ios-filled/24/4D8076/instagram-new.png" class="w-5 h-5 opacity-50"/>
+                    <img src="https://img.icons8.com/ios-filled/24/4D8076/facebook-new.png" class="w-5 h-5 opacity-50"/>
+                    <img src="https://img.icons8.com/ios-filled/24/4D8076/tiktok.png" class="w-5 h-5 opacity-50"/>
+                </div>
+                <div class="flex justify-end gap-2 opacity-60 grayscale hover:grayscale-0 transition cursor-pointer">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Tabby_logo.svg" class="h-4"/>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Apple_Pay_logo.svg" class="h-4"/>
+                    <img src="https://img.icons8.com/color/48/visa.png" class="h-5"/>
+                    <img src="https://img.icons8.com/color/48/mastercard.png" class="h-5"/>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-black text-gray-800 mb-6">روابط سريعة</h3>
+                <ul class="space-y-3 text-gray-400 text-xs font-bold">
+                    <li><a href="#" class="hover:text-[#4D8076]">الصفحة الرئيسية</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">تسجيل الدخول</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">التسجيل للطلاب والطالبات</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">التسجيل للمعلمين والمعلمات</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">التسجيل كمسوق</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">الاشتراكات</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-black text-gray-800 mb-6 invisible md:visible">عن المنصة</h3>
+                <ul class="space-y-3 text-gray-400 text-xs font-bold">
+                    <li><a href="#" class="hover:text-[#4D8076]">حول المنصة</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">تواصل معنا</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">الأسئلة الشائعة</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">كيف تعمل المنصة</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">شروط وأحكام</a></li>
+                    <li><a href="#" class="hover:text-[#4D8076]">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+
+            <div class="flex flex-col items-end">
+                <img src="https://moalimy.com/assets/images/logo.png" class="h-14 mb-6" alt="Logo">
+                <p class="text-gray-400 text-[10px] leading-relaxed text-right font-bold italic">
+                    المنصة العربية الأولى التي توفر أفضل المعلمين والمعلمات لتقديم الدروس الخاصة للطلاب والطالبات في منطقة الخليج العربي بأسعار منافسة...
+                </p>
+                <a href="#" class="text-[#4D8076] font-black text-xs mt-4">الإطلاع على المزيد</a>
+            </div>
+        </div>
+
+        <div class="mt-16 pt-8 border-t border-gray-50 text-center text-gray-300 text-[10px]">
+            Copyright © 2026 moalimy.com | All Rights Reserved
+        </div>
+    </footer>
+
+</body>
+</html>
